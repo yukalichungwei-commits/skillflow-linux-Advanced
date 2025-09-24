@@ -1,0 +1,515 @@
+{
+  "學習路徑": [
+    {
+      "步驟": 1,
+      "播放清單": "Linux 核心設計",
+      "新增技能": [
+        "Debugging Issues",
+        "Debugging Memory Leaks",
+        "Debugging Performance",
+        "Memory Lifecycle",
+        "Using Browser DevTools"
+      ],
+      "所有技能": [
+        "Debugging Issues",
+        "Debugging Memory Leaks",
+        "Debugging Performance",
+        "Memory Lifecycle",
+        "Using Browser DevTools"
+      ],
+      "章節詳情": [
+        {
+          "章節名稱": "Linux 核心設計 : 以 User Mode Linux 進行開發及分析 (2020-2-8)",
+          "觀看人數": "6.1K",
+          "影片時長": "2:55:00",
+          "技能": "Using Browser DevTools",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=ivqO-yCgk2o"
+        },
+        {
+          "章節名稱": "Linux 核心設計 -線上/實體課程說明(2020年春季)",
+          "觀看人數": "12.6K",
+          "影片時長": "3:15:20",
+          "技能": "Memory Lifecycle",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=lAurEgzZ6YY"
+        },
+        {
+          "章節名稱": "Linux 核心設計 : 以 User Mode Linux 進行開發及分析 (2020-2-8)",
+          "觀看人數": "6.1K",
+          "影片時長": "2:55:00",
+          "技能": "Memory Lifecycle",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=ivqO-yCgk2o"
+        },
+        {
+          "章節名稱": "Linux 核心設計：記憶體管理 (一) (2019-04-11)",
+          "觀看人數": "11.8K",
+          "影片時長": "3:05:35",
+          "技能": "Memory Lifecycle",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=kY3g2r03erk"
+        },
+        {
+          "章節名稱": "Linux 核心設計：記憶體管理 (二) (2019-04-14)",
+          "觀看人數": "3.3K",
+          "影片時長": "3:00:09",
+          "技能": "Memory Lifecycle",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=0oABzHrZDPY"
+        },
+        {
+          "章節名稱": "Linux 核心設計：記憶體管理 (三) (2019-07-01)",
+          "觀看人數": "2.1K",
+          "影片時長": "2:41:10",
+          "技能": "Memory Lifecycle",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=9Kj7TBrvP-8"
+        },
+        {
+          "章節名稱": "Linux 核心設計：第一週作業 lab0 (2019-02-25)",
+          "觀看人數": "1.8K",
+          "影片時長": "59:06:06",
+          "技能": "Memory Lifecycle",
+          "難度分級": "Intermediate",
+          "影片連結": "https://www.youtube.com/watch?v=Oryj98W9wHs"
+        },
+        {
+          "章節名稱": "Linux 核心設計 -線上/實體課程說明(2020年春季)",
+          "觀看人數": "12.6K",
+          "影片時長": "3:15:20",
+          "技能": "Debugging Memory Leaks",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=lAurEgzZ6YY"
+        },
+        {
+          "章節名稱": "Linux 核心設計 : 以 User Mode Linux 進行開發及分析 (2020-2-8)",
+          "觀看人數": "6.1K",
+          "影片時長": "2:55:00",
+          "技能": "Debugging Memory Leaks",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=ivqO-yCgk2o"
+        },
+        {
+          "章節名稱": "Linux 核心設計：記憶體管理 (一) (2019-04-11)",
+          "觀看人數": "11.8K",
+          "影片時長": "3:05:35",
+          "技能": "Debugging Memory Leaks",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=kY3g2r03erk"
+        },
+        {
+          "章節名稱": "Linux 核心設計：記憶體管理 (二) (2019-04-14)",
+          "觀看人數": "3.3K",
+          "影片時長": "3:00:09",
+          "技能": "Debugging Memory Leaks",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=0oABzHrZDPY"
+        },
+        {
+          "章節名稱": "Linux 核心設計：記憶體管理 (三) (2019-07-01)",
+          "觀看人數": "2.1K",
+          "影片時長": "2:41:10",
+          "技能": "Debugging Memory Leaks",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=9Kj7TBrvP-8"
+        },
+        {
+          "章節名稱": "Linux 核心設計：第一週作業 lab0 (2019-02-25)",
+          "觀看人數": "1.8K",
+          "影片時長": "59:06:06",
+          "技能": "Debugging Memory Leaks",
+          "難度分級": "Intermediate",
+          "影片連結": "https://www.youtube.com/watch?v=Oryj98W9wHs"
+        },
+        {
+          "章節名稱": "Linux 核心設計：透過 eBPF 觀察作業系統行為 (2018-11-15)",
+          "觀看人數": "13.4K",
+          "影片時長": "3:05:53",
+          "技能": "Debugging Memory Leaks",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=UmCnh6mELwA"
+        },
+        {
+          "章節名稱": "Linux 核心設計：透過 eBPF 觀察作業系統行為 (2018-11-15)",
+          "觀看人數": "13.4K",
+          "影片時長": "3:05:53",
+          "技能": "Debugging Issues",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=UmCnh6mELwA"
+        },
+        {
+          "章節名稱": "Linux 核心設計：透過 eBPF 觀察作業系統行為 (2018-11-15)",
+          "觀看人數": "13.4K",
+          "影片時長": "3:05:53",
+          "技能": "Debugging Performance",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=UmCnh6mELwA"
+        }
+      ]
+    },
+    {
+      "步驟": 1,
+      "播放清單": "Linux 核心設計",
+      "新增技能": [
+        "Debugging Issues",
+        "Debugging Memory Leaks",
+        "Debugging Performance",
+        "Memory Lifecycle",
+        "Using Browser DevTools"
+      ],
+      "所有技能": [
+        "Debugging Issues",
+        "Debugging Memory Leaks",
+        "Debugging Performance",
+        "Memory Lifecycle",
+        "Using Browser DevTools"
+      ],
+      "技能章節數": {
+        "Using Browser DevTools": 1,
+        "Memory Lifecycle": 6,
+        "Debugging Memory Leaks": 7,
+        "Debugging Issues": 1,
+        "Debugging Performance": 1
+      },
+      "技能章節對應": {
+        "Using Browser DevTools": [
+          {
+            "chapter_index": 9,
+            "章節": "Linux 核心設計 : 以 User Mode Linux 進行開發及分析 (2020-2-8)",
+            "擷取關鍵字理由": "Understanding Linux kernel design,  especially through development and analysis using User Mode Linux, requires advanced knowledge of system architecture, memory management, and kernel development concepts.",
+            "影片時長": "2:55:00",
+            "難度分級": "Advanced",
+            "觀看人數": "6.1K",
+            "影片連結": "https://www.youtube.com/watch?v=ivqO-yCgk2o",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "using"
+                ]
+              },
+              "matched_keywords": [
+                "using"
+              ],
+              "method": "single_field_strict"
+            }
+          }
+        ],
+        "Memory Lifecycle": [
+          {
+            "chapter_index": 8,
+            "章節": "Linux 核心設計 -線上/實體課程說明(2020年春季)",
+            "擷取關鍵字理由": "Linux 核心設計涵蓋了深入的操作系統層面知識，如 kernel architecture, memory management, process scheduling,  等，屬於進階層級的內容",
+            "影片時長": "3:15:20",
+            "難度分級": "Advanced",
+            "觀看人數": "12.6K",
+            "影片連結": "https://www.youtube.com/watch?v=lAurEgzZ6YY",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "memory"
+                ]
+              },
+              "matched_keywords": [
+                "memory"
+              ],
+              "method": "single_field_strict"
+            }
+          },
+          {
+            "chapter_index": 9,
+            "章節": "Linux 核心設計 : 以 User Mode Linux 進行開發及分析 (2020-2-8)",
+            "擷取關鍵字理由": "Understanding Linux kernel design,  especially through development and analysis using User Mode Linux, requires advanced knowledge of system architecture, memory management, and kernel development concepts.",
+            "影片時長": "2:55:00",
+            "難度分級": "Advanced",
+            "觀看人數": "6.1K",
+            "影片連結": "https://www.youtube.com/watch?v=ivqO-yCgk2o",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "memory"
+                ]
+              },
+              "matched_keywords": [
+                "memory"
+              ],
+              "method": "single_field_strict"
+            }
+          },
+          {
+            "chapter_index": 13,
+            "章節": "Linux 核心設計：記憶體管理 (一) (2019-04-11)",
+            "擷取關鍵字理由": "Chapters focusing on Linux core design, especially memory management, delve deep into kernel internals and advanced concepts, requiring a strong understanding of system architecture and programming.",
+            "影片時長": "3:05:35",
+            "難度分級": "Advanced",
+            "觀看人數": "11.8K",
+            "影片連結": "https://www.youtube.com/watch?v=kY3g2r03erk",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "memory"
+                ]
+              },
+              "matched_keywords": [
+                "memory"
+              ],
+              "method": "single_field_strict"
+            }
+          },
+          {
+            "chapter_index": 14,
+            "章節": "Linux 核心設計：記憶體管理 (二) (2019-04-14)",
+            "擷取關鍵字理由": "Understanding memory management in a Linux kernel requires in-depth knowledge of system architecture, data structures, and kernel internals, falling into the advanced category.",
+            "影片時長": "3:00:09",
+            "難度分級": "Advanced",
+            "觀看人數": "3.3K",
+            "影片連結": "https://www.youtube.com/watch?v=0oABzHrZDPY",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "memory"
+                ]
+              },
+              "matched_keywords": [
+                "memory"
+              ],
+              "method": "single_field_strict"
+            }
+          },
+          {
+            "chapter_index": 19,
+            "章節": "Linux 核心設計：記憶體管理 (三) (2019-07-01)",
+            "擷取關鍵字理由": "Memory management is a complex topic typically covered at an advanced level. It involves understanding kernel structures and system architecture,  requiring in-depth knowledge of operating system internals.",
+            "影片時長": "2:41:10",
+            "難度分級": "Advanced",
+            "觀看人數": "2.1K",
+            "影片連結": "https://www.youtube.com/watch?v=9Kj7TBrvP-8",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "memory"
+                ]
+              },
+              "matched_keywords": [
+                "memory"
+              ],
+              "method": "single_field_strict"
+            }
+          },
+          {
+            "chapter_index": 20,
+            "章節": "Linux 核心設計：第一週作業 lab0 (2019-02-25)",
+            "擷取關鍵字理由": "The title suggests an introductory deep-dive into Linux kernel design, implying concepts like process management, data structures, and memory management which fall under the Intermediate level.",
+            "影片時長": "59:06:06",
+            "難度分級": "Intermediate",
+            "觀看人數": "1.8K",
+            "影片連結": "https://www.youtube.com/watch?v=Oryj98W9wHs",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "memory"
+                ]
+              },
+              "matched_keywords": [
+                "memory"
+              ],
+              "method": "single_field_strict"
+            }
+          }
+        ],
+        "Debugging Memory Leaks": [
+          {
+            "chapter_index": 8,
+            "章節": "Linux 核心設計 -線上/實體課程說明(2020年春季)",
+            "擷取關鍵字理由": "Linux 核心設計涵蓋了深入的操作系統層面知識，如 kernel architecture, memory management, process scheduling,  等，屬於進階層級的內容",
+            "影片時長": "3:15:20",
+            "難度分級": "Advanced",
+            "觀看人數": "12.6K",
+            "影片連結": "https://www.youtube.com/watch?v=lAurEgzZ6YY",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "memory"
+                ]
+              },
+              "matched_keywords": [
+                "memory"
+              ],
+              "method": "single_field_strict"
+            }
+          },
+          {
+            "chapter_index": 9,
+            "章節": "Linux 核心設計 : 以 User Mode Linux 進行開發及分析 (2020-2-8)",
+            "擷取關鍵字理由": "Understanding Linux kernel design,  especially through development and analysis using User Mode Linux, requires advanced knowledge of system architecture, memory management, and kernel development concepts.",
+            "影片時長": "2:55:00",
+            "難度分級": "Advanced",
+            "觀看人數": "6.1K",
+            "影片連結": "https://www.youtube.com/watch?v=ivqO-yCgk2o",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "memory"
+                ]
+              },
+              "matched_keywords": [
+                "memory"
+              ],
+              "method": "single_field_strict"
+            }
+          },
+          {
+            "chapter_index": 13,
+            "章節": "Linux 核心設計：記憶體管理 (一) (2019-04-11)",
+            "擷取關鍵字理由": "Chapters focusing on Linux core design, especially memory management, delve deep into kernel internals and advanced concepts, requiring a strong understanding of system architecture and programming.",
+            "影片時長": "3:05:35",
+            "難度分級": "Advanced",
+            "觀看人數": "11.8K",
+            "影片連結": "https://www.youtube.com/watch?v=kY3g2r03erk",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "memory"
+                ]
+              },
+              "matched_keywords": [
+                "memory"
+              ],
+              "method": "single_field_strict"
+            }
+          },
+          {
+            "chapter_index": 14,
+            "章節": "Linux 核心設計：記憶體管理 (二) (2019-04-14)",
+            "擷取關鍵字理由": "Understanding memory management in a Linux kernel requires in-depth knowledge of system architecture, data structures, and kernel internals, falling into the advanced category.",
+            "影片時長": "3:00:09",
+            "難度分級": "Advanced",
+            "觀看人數": "3.3K",
+            "影片連結": "https://www.youtube.com/watch?v=0oABzHrZDPY",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "memory"
+                ]
+              },
+              "matched_keywords": [
+                "memory"
+              ],
+              "method": "single_field_strict"
+            }
+          },
+          {
+            "chapter_index": 19,
+            "章節": "Linux 核心設計：記憶體管理 (三) (2019-07-01)",
+            "擷取關鍵字理由": "Memory management is a complex topic typically covered at an advanced level. It involves understanding kernel structures and system architecture,  requiring in-depth knowledge of operating system internals.",
+            "影片時長": "2:41:10",
+            "難度分級": "Advanced",
+            "觀看人數": "2.1K",
+            "影片連結": "https://www.youtube.com/watch?v=9Kj7TBrvP-8",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "memory"
+                ]
+              },
+              "matched_keywords": [
+                "memory"
+              ],
+              "method": "single_field_strict"
+            }
+          },
+          {
+            "chapter_index": 20,
+            "章節": "Linux 核心設計：第一週作業 lab0 (2019-02-25)",
+            "擷取關鍵字理由": "The title suggests an introductory deep-dive into Linux kernel design, implying concepts like process management, data structures, and memory management which fall under the Intermediate level.",
+            "影片時長": "59:06:06",
+            "難度分級": "Intermediate",
+            "觀看人數": "1.8K",
+            "影片連結": "https://www.youtube.com/watch?v=Oryj98W9wHs",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "memory"
+                ]
+              },
+              "matched_keywords": [
+                "memory"
+              ],
+              "method": "single_field_strict"
+            }
+          },
+          {
+            "chapter_index": 32,
+            "章節": "Linux 核心設計：透過 eBPF 觀察作業系統行為 (2018-11-15)",
+            "擷取關鍵字理由": "Understanding eBPF requires knowledge of advanced kernel concepts, network programming, and debugging techniques, hence categorized as Advanced.",
+            "影片時長": "3:05:53",
+            "難度分級": "Advanced",
+            "觀看人數": "13.4K",
+            "影片連結": "https://www.youtube.com/watch?v=UmCnh6mELwA",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "debugging"
+                ]
+              },
+              "matched_keywords": [
+                "debugging"
+              ],
+              "method": "single_field_strict"
+            }
+          }
+        ],
+        "Debugging Issues": [
+          {
+            "chapter_index": 32,
+            "章節": "Linux 核心設計：透過 eBPF 觀察作業系統行為 (2018-11-15)",
+            "擷取關鍵字理由": "Understanding eBPF requires knowledge of advanced kernel concepts, network programming, and debugging techniques, hence categorized as Advanced.",
+            "影片時長": "3:05:53",
+            "難度分級": "Advanced",
+            "觀看人數": "13.4K",
+            "影片連結": "https://www.youtube.com/watch?v=UmCnh6mELwA",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "debugging"
+                ]
+              },
+              "matched_keywords": [
+                "debugging"
+              ],
+              "method": "single_field_strict"
+            }
+          }
+        ],
+        "Debugging Performance": [
+          {
+            "chapter_index": 32,
+            "章節": "Linux 核心設計：透過 eBPF 觀察作業系統行為 (2018-11-15)",
+            "擷取關鍵字理由": "Understanding eBPF requires knowledge of advanced kernel concepts, network programming, and debugging techniques, hence categorized as Advanced.",
+            "影片時長": "3:05:53",
+            "難度分級": "Advanced",
+            "觀看人數": "13.4K",
+            "影片連結": "https://www.youtube.com/watch?v=UmCnh6mELwA",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "debugging"
+                ]
+              },
+              "matched_keywords": [
+                "debugging"
+              ],
+              "method": "single_field_strict"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "未覆蓋技能": [
+    "Garbage Collection"
+  ],
+  "補充建議": {
+    "Garbage Collection": "Garbage Collection 相關課程"
+  }
+}
